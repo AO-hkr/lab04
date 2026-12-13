@@ -1,0 +1,37 @@
+lab04
+
+numbers in all tests range 0-100, exclude 100, generated question can not be over 100.
+answers to question must be non-negative, generated question can not result in negative answers.
+
+## Main menu
+choice, practice, test, exit
+
+## practice
+[choice, addition, subtraction or mix (each choice has 10 questions)](func mode)
+[display question](func gen_problem)
+ask for answer
+check answer until correct answer is given
+(func response)
+after all 10 question(n), exit to main menu
+
+## Test
+[choice, addition, subtraction or mix (each choice has 15 questions)](func mode)
+[display question](func gen_problem)
+ask for answer
+after all 15 questions(n), display results
+exit to main menu
+
+----------- functions -----------
+
+fun mode(arg = add/sub/mix)
+if add c = 1
+if sub c = -1
+if mix alternate between 1 and -1, random_numb % == 0
+This function takes an arg if test/practice should be addition or subtraction
+n1 = randomly generated number between 1 < x < 99
+n2 = randomly generate number between 1 < x > (100-n1)
+for  n1+c*n2
+
+fun response(arg = correct/incorrect)
+this function randomly selects 1 out of N number of responses depending on arg.
+
